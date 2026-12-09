@@ -1,6 +1,6 @@
 # Hi, I'm Aliyya (Ayya) 👋
 
-I'm a business and data analyst finishing a Master of Commerce (Data Analytics in Business) at the University of Sydney as an Australia Awards Scholar. Before that, I spent 2+ years in analytics roles at Indonesia Mengajar, Garudafood and Unilever, turning operational data into dashboards, impact reports and decisions.
+I'm a business and data analyst finishing a Master of Commerce (Data Analytics in Business) at the University of Sydney as an Australia Awards Scholar. Before that, I spent 3+ years in analytics roles at Indonesia Mengajar, Garudafood and Unilever, turning operational data into dashboards, impact reports and decisions.
 
 **Tools:** Python (pandas, scikit-learn, statsmodels, TensorFlow, Plotly, GeoPandas) · SQL · Excel and VBA · Power BI · SPSS
 
